@@ -14,7 +14,7 @@ function App() {
 
   useEffect(() => {
     axios
-      .get('https://dragonball-api.com/api/characters?race=Saiyan') // Replace with the actual API endpoint
+      .get('https://dragonball-api.com/api/characters?race=Saiyan')
       .then((response) => {
         const data = Array.isArray(response.data) ? response.data : response.data.items;
         console.log(response.data);
